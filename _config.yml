@@ -1,0 +1,10 @@
+title: TaiwanTuan Travel Quick-Reference Notes
+description: Practical checklists and quick comparisons for international visitors traveling to Taiwan—arrival card, Airport MRT, EasyCard vs iPASS, THSR, tax refund, and night markets.
+url: https://yt77227722-tech.github.io
+baseurl: /taiwantuan-guides
+theme: jekyll-theme-cayman
+lang: en
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+show_downloads: false
